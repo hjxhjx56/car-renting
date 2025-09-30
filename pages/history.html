@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>历史订单</title>
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/theme.css">
+  <link rel="stylesheet" href="../css/header.css">
+  <link rel="stylesheet" href="../css/footer.css">
+  <link rel="stylesheet" href="../css/user.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+    }
+
+    /* 样式化表格 */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+    th, td {
+      padding: 12px 15px;
+      text-align: center;
+      border: 1px solid #ddd;
+      white-space: nowrap; /* 防止换行 */
+    }
+    th {
+      background-color: #4CAF50;
+      color: white;
+      font-weight: bold;
+    }
+    td {
+      background-color: #fafafa;
+    }
+    tr:nth-child(even) td {
+      background-color: #f1f1f1;
+    }
+    tr:hover td {
+      background-color: #f0f0f0;
+    }
+
+    h2 {
+      text-align: center;
+      color: #333;
+      margin-bottom: 20px;
+    }
+
+    .right {
+      padding: 20px;
+      background-color: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    /* 其他样式 */
+    .list a {
+      text-decoration: none;
+      color: #333;
+    }
+
+    /* 给可点击文本加下划线 */
+    .clickable {
+      text-decoration: underline;
+      cursor: pointer; /* 鼠标悬停时显示为手形 */
+      color: #4CAF50;
+    }
+
+    /* 弹窗样式 */
+    .popup-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.5);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 1000;
+    }
+
+    .popup-content {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+
+    .popup-button {
+      padding: 10px 20px;
+      background-color: #4CAF50;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <section class="mx">
+      <img src="../images/logo.png" alt="" loading="lazy">
+      <p class="title">全国直营 免费异地还车</p>
+    </section>
+    <ul class="mx">
+      <li>
+        <a href="./index.html">首页</a>
+      </li>
+      <li>
+        <a href="./select.html">租车</a>
+      </li>
+      <li>
+        <a href="./city.html">服务网点</a>
+      </li>
+      <li class="current">
+        <a href="./user.html">我的</a>
+      </li>
+    </ul>
+  </header>
+
+  <div class="userContainer mx">
+    <section class="left">
+      <div>
+        <p class="bgTitle">
+          我的订单
+        </p>
+        <div class="list">
+          <a href="javascript:;">订单管理</a>
+          <a class="current" href="javascript:;">我的订单</a>
+        </div>
+      </div>
+      <div>
+        <p class="bgTitle">
+          我的资产
+        </p>
+        <div class="list">
+          <a href="javascript:;">我的代金券</a>
+          <a href="javascript:;">我的优惠编码</a>
+          <a href="javascript:;">我的积分</a>
+        </div>
+      </div>
+      <div>
+        <p class="bgTitle">
+          个人中心
+        </p>
+        <div class="list">
+          <a href="javascript:;">用户信息</a>
+          <a href="javascript:;">实际承租人</a>
+          <a href="javascript:;">常用收件信息</a>
+          <a href="javascript:;">我的发票</a>
+          <a href="javascript:;">增票资质</a>
+          <a href="javascript:;">我的违章</a>
+          <a href="javascript:;">政企信息</a>
+        </div>
+      </div>
+    </section>
+    
+    <section class="right">
+      <h2>历史订单</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>订单编号</th>
+            <th>开始日期</th>
+            <th>结束日期</th>
+            <th>取车地点</th>
+            <th>还车地点</th>
+            <th>订单状态</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>2024-10-01</td>
+            <td>2024-10-25</td>
+            <td>浙江-杭州-上城</td>
+            <td>浙江-杭州-上城</td>
+            <td>已完成</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>2024-12-11</td>
+            <td>2024-12-26</td>
+            <td>浙江-宁波-鄞州</td>
+            <td>浙江-杭州-西湖</td>
+            <td><span id="order-status" class="clickable">进行中</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </div>
+
+  <footer>
+    <section class="copy mx">
+      <div class="moreLink">
+        <a href="javascript:;">
+          关于九天
+        </a>
+        <a href="javascript:;">
+            关于九天
+        </a>
+        <a href="javascript:;">
+            关于九天
+        </a>
+        <a href="javascript:;">
+            关于九天
+        </a>
+        <a href="javascript:;">
+            关于九天
+        </a>
+        <a href="javascript:;">
+            关于九天
+        </a>
+      </div>
+      <div class="cRight">
+        <a href="javascript:;">
+            Copyright © 2024-2024 杭州九天信息技术服务有限公司   联系电话：18069070096  违法和不良信息举报：2050192470@qq.com
+        </a>
+      </div>
+    </section>
+  </footer>
+
+  <script>
+    // 获取"进行中"文本元素
+    document.getElementById("order-status").addEventListener("click", function() {
+      // 创建弹窗
+      const confirmPopup = document.createElement("div");
+      confirmPopup.classList.add("popup-overlay");
+
+      // 弹窗内容
+      const popupContent = document.createElement("div");
+      popupContent.classList.add("popup-content");
+
+      const popupText = document.createElement("p");
+      popupText.innerText = "你是否要立即还车？";
+
+      const backButton = document.createElement("button");
+      backButton.classList.add("popup-button");
+      backButton.innerText = "立即还车";
+
+      // 点击按钮后跳转
+      backButton.addEventListener("click", function() {
+        window.location.href = "./back.html";
+      });
+
+      popupContent.appendChild(popupText);
+      popupContent.appendChild(backButton);
+      confirmPopup.appendChild(popupContent);
+
+      // 将弹窗添加到页面中
+      document.body.appendChild(confirmPopup);
+
+      // 点击弹窗外部区域关闭弹窗
+      confirmPopup.addEventListener("click", function(e) {
+        if (e.target === confirmPopup) {
+          document.body.removeChild(confirmPopup);
+        }
+      });
+    });
+  </script>
+</body>
+</html>

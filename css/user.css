@@ -1,0 +1,189 @@
+div.userContainer {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 40px;
+  padding: 30px 0;
+}
+
+div.userContainer .left {
+  width: 17%;
+  height: auto;
+}
+
+div.userContainer .left > div {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+div.userContainer .left > div p.bgTitle {
+  width: calc(100% - 20px);
+  background-color: #ccc;
+  color: #333;
+  padding: 12px 10px;
+}
+
+div.userContainer .left > div div.list {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  background-color: #e3e3e3;
+  font-size: 14px;
+}
+
+div.userContainer .left > div div.list a {
+  width: calc(100% - 20px);
+  color: #333;
+  padding: 10px 10px;
+  border-left: 3px solid transparent;
+}
+
+div.userContainer .left > div div.list a:hover {
+  border-color: var(--main-color);
+}
+
+div.userContainer .left > div div.list a.current {
+  background-color: #fff;
+  border-color: var(--main-color);
+}
+
+div.userContainer .right {
+  width: 60%;
+}
+
+div.userContainer .right .payInfo {
+  padding: 30px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #e3e3e3;
+}
+
+div.userContainer .right .payInfo .top,
+div.userContainer .right .payInfo .bottom {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+}
+
+div.userContainer .right .payInfo .top {
+  padding-bottom: 30px;
+  border-bottom: 1px dashed #ccc;
+}
+
+div.userContainer .right .payInfo .bottom {
+  padding-top: 30px;
+}
+
+div.userContainer .right .payInfo .top p {
+  color: var(--main-color);
+  display: flex;
+  align-items: flex-end;
+}
+
+div.userContainer .right .payInfo .top p:nth-child(1) span {
+  font-size: 20px;
+}
+
+div.userContainer .right .payTyper {
+  width: 100%;
+  height: auto;
+}
+
+div.userContainer .right .payTyper > .it {
+  border: 2px solid var(--main-color);
+  width: 100%;
+  height: 200px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  display: none;
+}
+
+div.userContainer .right .payTyper > div > div {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  align-items: center;
+}
+
+div.userContainer .right .payTyper > div > div > div {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+div.userContainer .right .payTyper > div > div > div svg {
+  scale: .7;
+}
+
+div.userContainer .right .payTyper > div a {
+  display: block;
+  padding: 10px 20px;
+  background-color: var(--main-color);
+  color: #fff;
+  border-radius: 3px;
+}
+
+div.userContainer .right .payTyper > div a:hover {
+  filter: brightness(.9);
+}
+
+div.userContainer .right #bank:checked ~ div.bank {
+  display: flex;
+}
+
+div.userContainer .right #balance:checked ~ div.balance {
+  display: flex;
+}
+
+div.userContainer .right #vouchers:checked ~ div.vouchers {
+  display: flex;
+}
+
+div.userContainer .right .payTyper div.nav {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+  margin: 50px 0 10px;
+}
+
+div.userContainer .right .payTyper div.nav label {
+  border-radius: 2px;
+  border: 1px solid #e3e3e3;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+div.userContainer .right .payTyper div.nav label:hover {
+  border-color: #333;
+}
+
+div.userContainer .right #bank:checked ~ div.nav label[for="bank"] {
+  border-color: var(--main-color);
+  color: var(--main-color);
+}
+
+div.userContainer .right #balance:checked ~ div.nav label[for="balance"] {
+  border-color: var(--main-color);
+  color: var(--main-color);
+}
+
+div.userContainer .right #vouchers:checked ~ div.nav label[for="vouchers"] {
+  border-color: var(--main-color);
+  color: var(--main-color);
+}
+
+div.userContainer .right input.con {
+  display: none;
+}

@@ -1,0 +1,136 @@
+footer {
+  width: 100%;
+  height: auto 100%;
+  box-sizing: border-box;
+  background-color: rgb(242, 242, 242);
+}
+
+footer section.typer {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border-bottom: 1px solid #ccc;
+  padding: 50px 0;
+}
+
+footer section.typer > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  font-size: 20px;
+  color: #515151;
+}
+
+footer section.links {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 50px 0;
+  border-bottom: 1px solid #ccc;
+}
+
+footer section.links > div.left {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  align-items: flex-start;
+  width: 70%;
+}
+
+footer section.links > div.left div.links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  font-size: 14px;
+  color: #666;
+  gap: 18px;
+}
+
+footer a:hover {
+  color: #333;
+}
+
+footer .fTitle {
+  font-size: 20px;
+  color: #666;
+  line-height: 25px;
+  margin: 5px 0 15px 0;
+}
+
+footer section.links > div.right {
+  width: 30%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 20px;
+}
+
+footer section.links > div.right img {
+  width: 110px;
+  height: auto;
+  object-position: center;
+  object-fit: contain;
+}
+
+footer section.city {
+  padding: 40px 0 20px 0;
+  border-bottom: 1px solid #ccc;
+}
+
+footer section.city .links {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+footer section.city .links > div {
+  text-align: left;
+  flex: 0 0 calc(100% / 9);
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+footer section.city .links > div a {
+  color: #666;
+}
+
+footer section.city .links > div a:hover {
+  color: #333;
+  text-decoration: underline;
+}
+
+footer section.copy {
+  padding: 50px 0;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+footer section.copy > div {
+  font-size: 13px;
+  color: #555;
+}
+
+footer section.copy > div a {
+  position: relative;
+  margin: 0 5px;
+}
+
+footer section.copy > div a::after {
+  position: absolute;
+  right: -5px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1px;
+  height: 80%;
+  content: '';
+  display: block;
+  background-color: #333;
+}
+
+footer section.copy > div a:last-of-type:after {
+  display: none;
+}

@@ -1,0 +1,365 @@
+section.dure {
+  
+}
+
+section.dure .progress-container {
+  width: calc(100% - 160px);
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 80px;
+}
+
+section.dure .progress-bar {
+  position: absolute;
+  top: 21px;
+}
+
+section.dure div.sucess {
+  left: 100px;
+  width: 40%;
+  height: 4px;
+  background: linear-gradient(to right, var(--sucess-color), var(--main-color));
+}
+
+section.dure div.not {
+  right: 100px;
+  width: 40%;
+  height: 4px;
+  background-color: #e3e3e3;
+}
+
+section.dure .progress-container .step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+section.dure .progress-container .step-number {
+  width: 35px;
+  height: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 5vw;
+  background-color: var(--main-color);
+  color: #fff;
+  border: 5px solid #fff;
+  z-index: 9;
+}
+
+section.dure .progress-container #step3 .step-number {
+  background-color: #ccc;
+}
+
+section.dure .progress-container #step1 .step-number {
+  background-color: var(--sucess-color);
+}
+
+/* orderContainer */
+div.orderContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 50px 0;
+}
+
+div.orderContainer div.left {
+  width: 74%;
+  border-radius: 3px;
+  border: 1px solid #e3e3e3;
+  padding: 10px 0;
+}
+
+div.orderContainer div.left section.orderInfo {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 30px;
+  padding: 10px 20px;
+}
+
+div.orderContainer div.left section.orderInfo .carTxt {
+  text-align: center;
+  width: 60%;
+}
+
+div.orderContainer div.left img {
+  object-fit: cover;
+  object-position: center;
+  width: 100%;
+  height: auto;
+}
+
+div.orderContainer div.left section.orderInfo .carTxt > p span {
+  color: var(--main-color);
+}
+
+div.orderContainer div.left section.orderInfo .orderTxt .top {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+}
+
+div.orderContainer div.left section.orderInfo p.name {
+  font-size: 25px;
+  color: #666;
+}
+
+div.orderContainer div.left section.orderInfo p.name span,
+div.orderContainer div.left section.orderInfo a {
+  font-size: 14px;
+  color: var(--main-color);
+}
+
+div.orderContainer div.left section.orderInfo .ads {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+div.orderContainer .title {
+  font-size: 15px !important;
+  color: #333 !important;
+  font-weight: bolder;
+  line-height: 25px;
+}
+
+div.orderContainer div.left section.orderInfo p {
+  font-size: 13px;
+  color: #666;
+  line-height: 23px;
+}
+
+div.orderContainer div.left section.orderInfo .infoTip {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 5px;
+}
+
+div.orderContainer div.left section.orderInfo .infoTip a {
+  filter: brightness(.7);
+}
+
+div.orderContainer div.left section.orderInfo .infoTip a span {
+  text-decoration: underline;
+  filter: none;
+}
+
+div.orderContainer div.left section.orderInfo .infoTip a:hover {
+  filter: none;
+}
+
+/* other */
+div.orderContainer div.left section.other .top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 15px;
+  width: calc(100% - 30px);
+  background-color: #e3e3e3;
+}
+
+div.orderContainer div.left section.other .top a {
+  font-size: 13px;
+  color: var(--main-color);
+}
+
+div.orderContainer div.left section.other .list {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  flex-direction: column;
+}
+
+div.orderContainer div.left section.other .list .item {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 20px 25px 20px 0;
+  width: calc(100% - 25px);
+}
+
+div.orderContainer div.left section.other .list .item:nth-child(2n) {
+  background-color: #e3e3e325;
+}
+
+div.orderContainer div.left section.other .list .item:hover {
+  background-color: #e3e3e34e;
+}
+
+div.orderContainer div.left section.other .list .item .btns {
+  margin-left: 20px;
+}
+
+div.orderContainer div.left section.other .list .item .listInfo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 7px;
+  margin-left: 10px;
+}
+
+div.orderContainer div.left section.other .list .item p.name {
+  font-size: 15px;
+  color: #333;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 5px;
+}
+
+div.orderContainer div.left section.other .list .item p.name svg path {
+  fill: var(--main-color);
+}
+
+div.orderContainer div.left section.other .list .item p {
+  font-size: 13px;
+  color: #666;
+}
+
+div.orderContainer div.left section.other .list .item .tag {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 8px;
+}
+
+div.orderContainer div.left section.other .list .item .tag > p {
+  border-radius: 3px;
+  padding: 3px 8px;
+  color: #fff;
+  font-size: 12px;
+  /* scale: .9; */
+}
+
+div.orderContainer div.left section.other .list .item .tag > p.ag,
+div.orderContainer div.left section.other .list .item .tag > p.hg {
+  background-color: rgb(237, 95, 99);
+}
+
+div.orderContainer div.left section.other .list .item .tag > p.sg {
+  background-color: rgb(244, 170, 82);
+}
+
+div.orderContainer div.left section.other .list .item > p {
+  margin-left: auto;
+  font-size: 18px;
+  color: var(--main-color);
+}
+
+/* carShop */
+div.orderContainer div.carShop {
+  width: 24%;
+  overflow: hidden;
+  border-radius: 2px;
+  border: 1px solid #e3e3e3;
+}
+
+div.orderContainer div.carShop p.name {
+  line-height: 35px;
+  font-size: 16px;
+  color: var(--main-color);
+  background-color: #e3e3e365;
+  text-indent: 1em;
+}
+
+div.orderContainer div.carShop .shopList {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+div.orderContainer div.carShop .shopList .item {
+  width: 100%;
+  padding: 20px 10px;
+  border-bottom: 1px dashed #e3e3e3;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+div.orderContainer div.carShop .shopList .item:hover {
+  background-color: #e3e3e326;
+}
+
+div.orderContainer div.carShop .shopList .item:hover p.cTitle {
+  color: #000;
+}
+
+div.orderContainer div.carShop .shopList .item .txt {
+  font-size: 12px;
+  line-height: 14px;
+  color: #666;
+}
+
+div.orderContainer div.carShop .shopList .item .txt .cTitle {
+  font-size: 15px;
+  color: #555;
+  line-height: 30px;
+}
+
+div.orderContainer div.carShop .shopList .item .price {
+  font-size: 18px;
+  color: #555;
+  margin-right: 20px;
+}
+
+div.orderContainer div.carShop .bottom {
+  padding: 30px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: flex-end;
+  gap: 20px;
+}
+
+div.orderContainer div.carShop .bottom > div {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+div.orderContainer div.carShop .bottom p {
+  font-size: 18px;
+  color: var(--main-color);
+}
+
+div.orderContainer div.carShop .bottom a {
+  display: block;
+  padding: 10px 20px;
+  background-color: var(--main-color);
+  color: #fff;
+  border-radius: 2px;
+  font-size: 14px;
+}
+
+div.orderContainer div.carShop .bottom a:hover {
+  filter: brightness(.9);
+}
+
+div.orderContainer div.carShop .tip {
+  border-top: 1px solid #e3e3e3;
+  padding: 20px 15px;
+  font-size: 12px;
+  color: #666;
+  background-color: #e3e3e33b;
+  line-height: 16px;
+}
+
+div.orderContainer div.carShop .tip p {
+  margin-top: 10px;
+}

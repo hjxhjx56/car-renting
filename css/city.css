@@ -1,0 +1,43 @@
+.region-container {
+    display: flex;
+    justify-content: space-between;
+    height: calc(100vh - 100px); /* 调整高度，去除header和footer的部分 */
+  }
+  
+  .region-column {
+    flex: 1;
+    padding: 10px;
+    border-right: 1px solid #ccc;
+    overflow-y: auto;
+  }
+  
+  .region-column:last-child {
+    border-right: none;
+  }
+  
+  button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 5px;
+    text-align: left;
+    border: 1px solid #ccc;
+    background-color: #f9f9f9;
+    cursor: pointer;
+    border-radius: 4px;
+  }
+  
+  button:hover {
+    background-color: #e6f7ff;
+  }
+  
+  button.selected {
+    background-color: #91d5ff;
+    border-color: #40a9ff;
+  }
+  
+  .hidden {
+    display: none;
+  }
+  
+  

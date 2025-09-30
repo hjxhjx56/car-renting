@@ -1,0 +1,65 @@
+header {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: auto 100%;
+  background-color: #fff;
+  border-bottom: 3px solid var(--main-color);
+  z-index: 10;
+}
+
+header section {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-end;
+  font-size: 18px;
+  color: var(--main-color);
+  gap: 10px;
+  padding: 20px 0;
+}
+
+header ul {
+  width: inherit;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  align-items: center;
+}
+
+header ul a {
+  position: relative;
+  display: block;
+  padding: 15px 20px;
+}
+
+header ul li {
+  position: relative;
+}
+
+header ul a::after {
+  position: absolute;
+  content: '';
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  display: none;
+  width: 0;
+  height: 0;
+  border-left: 5px solid transparent; /* 左边框 */
+  border-right: 5px solid transparent; /* 右边框 */
+  border-bottom: 5px solid var(--main-color); /* 底边框，蓝色 */
+}
+
+header ul a:hover::after {
+  display: block;
+}
+header ul a:hover,
+header ul li.current a {
+  color: var(--main-color);
+}
+
+header ul li.current a::after {
+  display: block;
+  border-bottom: 5px solid var(--main-color);
+}

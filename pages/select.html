@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/theme.css">
+  <link rel="stylesheet" href="../css/header.css">
+  <link rel="stylesheet" href="../css/footer.css">
+  <link rel="stylesheet" href="../css/select.css">
+</head>
+<body>
+  <header>
+    <section class="mx">
+      <img src="../images/logo.png" alt="" loading="lazy">
+      <p class="title">全国直营 免费异地还车</p>
+    </section>
+    <ul class="mx">
+      <li>
+        <a href="./index.html">首页</a>
+      </li>
+      <li class="current">
+        <a href="./select.html">租车</a>
+      </li>
+      <li>
+        <a href="./city.html">服务网点</a>
+      </li>
+      <li>
+        <a href="./history.html">我的</a>
+      </li>
+    </ul>
+  </header>
+
+  <div class="selecter mx">
+    <div class="left">
+      <section class="screen">
+        <div class="booking-form">
+          <div class="qu">
+            <div class="form-group">
+              <label for="return-store">取车门店：</label>
+              <select id="pickup-province">
+                <option value="" disabled selected>取车省份</option>
+                <option>河北</option>
+                <option>四川</option>
+              </select>
+              <div class="store">
+                <select id="pickup-store">
+                  <option value="" disabled selected>城市</option>
+                  <option>SM城市广场店</option>
+                  <option>其他地点</option>
+                </select>
+                <select id="pickup-region">
+                  <option value="" disabled selected>市区</option>
+                  <option>SM城市广场店</option>
+                  <option>其他地点</option>
+                </select>
+              </div>
+              <input type="checkbox" id="pickup-delivery">
+              <label for="pickup-delivery">送车上门</label>
+            </div>
+            <div class="form-group">
+              <label for="return-store">还车门店：</label>
+              <select id="return-province">
+                <option value="" disabled selected>取车省份</option>
+                <option>河北</option>
+                <option>四川</option>
+              </select>
+              <div class="store">
+                <select id="return-store">
+                  <option value="" disabled selected>城市</option>
+                  <option>SM城市广场店</option>
+                  <option>其他地点</option>
+                </select>
+                <select id="return-region">
+                  <option value="" disabled selected>市区</option>
+                  <option>SM城市广场店</option>
+                  <option>其他地点</option>
+                </select>
+              </div>
+              <input type="checkbox" id="return-delivery">
+              <label for="return-delivery">上门取车</label>
+              <input type="checkbox" id="isOther">
+              <label for="isOther">异地还车</label>
+            </div>
+          </div>
+          <div class="huan">
+            <div class="form-group">
+              <label for="pickup-date">取车时间：</label>
+              <input type="date" id="pickup-date" value="2024-12-08">
+              <input type="time" id="pickup-time" value="17:30">
+            </div>
+            <div class="form-group">
+              <label for="return-date">还车时间：</label>
+              <input type="date" id="return-date" value="2024-12-10">
+              <input type="time" id="return-time" value="10:00">
+            </div>
+          </div>
+          <button class="submit-button" onclick="submitForm()">查 询</button>
+        </div>
+      </section>
+
+      <section class="carBox">
+        <div class="carScreen">
+          <div class="pin">
+            <div class="left">品牌：</div>
+            <div class="right">
+              <a class="current" href="javascript:;">
+                全部
+              </a>
+              <div>
+              </div>
+            </div>
+          </div>
+          <div class="control">
+            <div>
+              <a class="current" data-sort="default" href="javascript:;">默认排序</a>
+              <a href="javascript:;" data-sort="priceAsc">按租金&uarr;</a>
+            </div>
+            <p class="count">
+              *共有
+              <span>
+                70
+              </span>
+              种车型可以租用
+            </p>
+          </div>
+        </div>
+
+        <div class="carList">
+          <div>
+            <div class="img">
+              <img src="../images/car-1.png" alt="" loading="lazy">
+            </div>
+            <div class="carInfo">
+              <p class="name">丰田卡罗拉</p>
+              <p class="tip">
+                <span class="one">无极变速</span>
+                <span class="two">1.5L</span>
+                <span>|</span>
+                <span class="three">三厢</span>
+                <span class="link">车辆详情></span>
+              </p>
+              <div class="or">
+                <p class="ar">数字钥匙自助取还</p>
+                <p>蓝牙链接</p>
+              </div>
+            </div>
+            <div class="carPrice">
+              <p>
+                ¥
+                <span>59</span>
+                /日均
+              </p>
+              <a href="javascript:;">预订</a>
+            </div>
+          </div>
+          <div>
+            <div class="img">
+              <img src="../images/car-1.png" alt="" loading="lazy">
+            </div>
+            <div class="carInfo">
+              <p class="name">丰田卡罗拉</p>
+              <p class="tip">
+                <span class="one">无极变速</span>
+                <span class="two">1.5L</span>
+                <span>|</span>
+                <span class="three">三厢</span>
+                <span class="link">车辆详情></span>
+              </p>
+              <div class="or">
+                <p class="ar">数字钥匙自助取还</p>
+                <p>蓝牙链接</p>
+              </div>
+            </div>
+            <div class="carPrice">
+              <p>
+                ¥
+                <span>59</span>
+                /日均
+              </p>
+              <a href="javascript:;">预订</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    
+    <section class="ads"></section>
+  </div>
+
+  <section class="goTop" id="goTop">
+    <svg t="1733713818272" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="12499" width="25" height="25"><path d="M153.979 174.004h718.833c16.142 0 29.127-12.986 29.127-29.127s-12.986-29.127-29.127-29.127h-718.833c-16.142 0-29.127 12.986-29.127 29.127s12.986 29.127 29.127 29.127zM533.845 246.701c-11.408-11.408-29.855-11.408-41.142 0l-351.952 351.952c-11.408 11.408-11.408 29.855 0 41.142 5.703 5.703 13.107 8.496 20.631 8.496s14.928-2.791 20.631-8.496l302.194-302.194v542.614c0 16.142 12.986 29.127 29.127 29.127s29.127-12.986 29.127-29.127v-542.614l302.194 302.194c5.703 5.703 13.107 8.496 20.631 8.496s14.928-2.791 20.631-8.496c11.408-11.408 11.408-29.855 0-41.142l-352.074-351.952z" fill="#515151" p-id="12500"></path></svg>
+  </section>
+  
+  <script src="../js/tools.js"></script>
+  <script src="../js/date.js"></script>
+  <script src="../js/select.js"></script>
+  <script src="../js/goTop.js"></script>
+</body>
+</html>

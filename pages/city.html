@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/theme.css">
+  <link rel="stylesheet" href="../css/header.css">
+  <link rel="stylesheet" href="../css/footer.css">
+  <link rel="stylesheet" href="../css/city.css">
+</head>
+<body>
+  <header>
+    <section class="mx">
+      <img src="../images/logo.png" alt="" loading="lazy">
+      <p class="title">全国直营 免费异地还车</p>
+    </section>
+    <ul class="mx">
+      <li>
+        <a href="./index.html">首页</a>
+      </li>
+      <li>
+        <a href="./select.html">租车</a>
+      </li>
+      <li>      
+        <li class="current"></li>
+        <a href="./city.html">服务网点</a>
+      </li>
+
+        <a href="./history.html">我的</a>
+      </li>
+    </ul>
+  </header>
+
+
+
+  <main>
+    <div class="region-container">
+      <!-- 省级行政区 -->
+      <div class="region-column" id="province-column">
+        <button class="province-btn" data-province="jiangsu">江苏省</button>
+        <button class="province-btn" data-province="zhejiang">浙江省</button>
+        <button class="province-btn" data-province="fujian">福建省</button>
+      </div>
+
+      <!-- 地级行政区 -->
+      <div class="region-column" id="city-column">
+        <div class="city hidden" id="jiangsu-cities">
+          <button class="city-btn" data-city="nanjing">南京市</button>
+          <button class="city-btn" data-city="suzhou">苏州市</button>
+          <button class="city-btn" data-city="wuxi">无锡市</button>
+        </div>
+        <div class="city hidden" id="zhejiang-cities">
+          <button class="city-btn" data-city="hangzhou">杭州市</button>
+          <button class="city-btn" data-city="ningbo">宁波市</button>
+          <button class="city-btn" data-city="wenzhou">温州市</button>
+        </div>
+        <div class="city hidden" id="fujian-cities">
+          <button class="city-btn" data-city="fuzhou">福州市</button>
+          <button class="city-btn" data-city="xiamen">厦门市</button>
+          <button class="city-btn" data-city="quanzhou">泉州市</button>
+        </div>
+      </div>
+
+      <!-- 县级行政区 -->
+      <div class="region-column" id="county-column">
+        <div class="county hidden" id="hangzhou-counties">
+          <button>上城区</button>
+          <button>西湖区</button>
+          <button>萧山区</button>
+        </div>
+        <div class="county hidden" id="ningbo-counties">
+          <button>海曙区</button>
+          <button>江北区</button>
+          <button>鄞州区</button>
+        </div>
+        <div class="county hidden" id="wenzhou-counties">
+            <button>鹿城区</button>
+            <button>龙湾区</button>
+            <button>瓯海区</button>
+        </div>        
+        <div class="county hidden" id="nanjing-counties">
+          <button>玄武区</button>
+          <button>秦淮区</button>
+          <button>建邺区</button>
+        </div>
+        <div class="county hidden" id="suzhou-counties">
+          <button>姑苏区</button>
+          <button>吴中区</button>
+          <button>吴江区</button>
+        </div> 
+        <div class="county hidden" id="wuxi-counties">
+          <button>梁溪区</button>
+          <button>锡山区</button>
+          <button>惠山区</button>
+        </div>              
+        <div class="county hidden" id="fuzhou-counties">
+          <button>鼓楼区</button>
+          <button>台江区</button>
+          <button>仓山区</button>
+        </div>  
+        <div class="county hidden" id="xiamen-counties">
+          <button>思明区</button>
+          <button>湖里区</button>
+          <button>集美区</button>
+        </div>  
+        <div class="county hidden" id="quanzhou-counties">
+          <button>鲤城区</button>
+          <button>丰泽区</button>
+          <button>洛江区</button>
+        </div>   
+        <!-- 根据需求继续添加其他县级行政区 -->
+      </div>
+    </div>
+  </main>
+
+
+
+
+  <footer>
+    <section class="copy mx">
+      <div class="moreLink">
+        <a href="javascript:;">
+          关于九天
+        </a>
+        <a href="javascript:;">
+          关于九天
+        </a>
+        <a href="javascript:;">
+          关于九天
+        </a>
+        <a href="javascript:;">
+          关于九天
+        </a>
+        <a href="javascript:;">
+          关于九天
+        </a>
+        <a href="javascript:;">
+          关于九天
+        </a>
+      </div>
+      <div class="cRight">
+        <a href="javascript:;">
+          Copyright © 2024-2024 杭州九天信息技术服务有限公司   联系电话：18069070096  违法和不良信息举报：2050192470@qq.com
+        </a>
+      </div>
+    </section>
+  </footer>
+
+  <script src="../js/tools.js" defer></script>
+  <script src="../js/date.js" defer></script>
+  <script src="../js/city.js"></script>
+  <!-- <script src="../js/index.js"></script> -->
+</body>
+</html>
